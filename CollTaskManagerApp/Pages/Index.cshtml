@@ -1,0 +1,57 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Tablero";
+}
+
+<section class="toolbar">
+    <button id="btnNew" class="btn primary">+ Nueva Tarea</button>
+    <div class="spacer"></div>
+    <label for="assigneeFilter">Asignado:</label>
+    <select id="assigneeFilter"></select>
+</section>
+
+<section class="grid">
+    <div class="col">
+        <h3>Pendiente</h3>
+        <div id="list-pending" class="list"></div>
+    </div>
+    <div class="col">
+        <h3>En progreso</h3>
+        <div id="list-inprogress" class="list"></div>
+    </div>
+    <div class="col">
+        <h3>Completada</h3>
+        <div id="list-completed" class="list"></div>
+    </div>
+</section>
+
+<dialog id="taskDialog">
+    <form id="taskForm" method="dialog">
+        <h3 id="dialogTitle">Nueva tarea</h3>
+        <input type="hidden" id="taskId" />
+        <div class="form-row">
+            <label>Título *</label>
+            <input id="title" maxlength="120" required />
+            <small class="error" id="errTitle"></small>
+        </div>
+        <div class="form-row">
+            <label>Descripción</label>
+            <textarea id="description" maxlength="2000"></textarea>
+        </div>
+        <div class="form-row two">
+            <div>
+                <label>Vence</label>
+                <input id="dueDate" type="date" />
+            </div>
+            <div>
+                <label>Asignado</label>
+                <select id="assignedUserId"></select>
+            </div>
+        </div>
+        <menu class="dialog-actions">
+            <button type="button" id="btnCancel" class="btn danger">Cancelar</button>
+            <button type="submit" id="btnSave" class="btn primary">Guardar</button>
+        </menu>
+    </form>
+</dialog>

@@ -1,0 +1,64 @@
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.AssemblyInfoInputs.cache
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.AssemblyInfo.cs
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.csproj.CoreCompileInputs.cache
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.RazorAssemblyInfo.cache
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.RazorAssemblyInfo.cs
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\appsettings.Development.json
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\appsettings.json
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\CollTaskManagerApp.staticwebassets.runtime.json
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\CollTaskManagerApp.exe
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\CollTaskManagerApp.deps.json
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\CollTaskManagerApp.runtimeconfig.json
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\CollTaskManagerApp.dll
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\CollTaskManagerApp.pdb
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets.build.json
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets.development.json
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets\msbuild.CollTaskManagerApp.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets\msbuild.build.CollTaskManagerApp.props
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.CollTaskManagerApp.props
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.CollTaskManagerApp.props
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\scopedcss\bundle\CollTaskManagerApp.styles.css
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\scopedcss\projectbundle\CollTaskManagerApp.bundle.scp.css
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.dll
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\refint\CollTaskManagerApp.dll
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.pdb
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.genruntimeconfig.cache
+C:\Desarrollo de Aplicaciones\Experies\ET\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\ref\CollTaskManagerApp.dll
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\appsettings.json
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\CollTaskManagerApp.staticwebassets.runtime.json
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\CollTaskManagerApp.staticwebassets.endpoints.json
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\CollTaskManagerApp.exe
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\CollTaskManagerApp.deps.json
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\CollTaskManagerApp.runtimeconfig.json
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\CollTaskManagerApp.dll
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\bin\Debug\net8.0\CollTaskManagerApp.pdb
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.AssemblyInfoInputs.cache
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.AssemblyInfo.cs
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.csproj.CoreCompileInputs.cache
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.RazorAssemblyInfo.cache
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.RazorAssemblyInfo.cs
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\scopedcss\bundle\CollTaskManagerApp.styles.css
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\scopedcss\projectbundle\CollTaskManagerApp.bundle.scp.css
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets\msbuild.CollTaskManagerApp.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets\msbuild.CollTaskManagerApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets\msbuild.build.CollTaskManagerApp.props
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.CollTaskManagerApp.props
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.CollTaskManagerApp.props
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.dll
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\refint\CollTaskManagerApp.dll
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.pdb
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\CollTaskManagerApp.genruntimeconfig.cache
+C:\Users\joel.rojas\Downloads\CollTaskManagerApp\CollTaskManagerApp\obj\Debug\net8.0\ref\CollTaskManagerApp.dll
